@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: solstice-docs-qa
+Version: 0.1.0
+Summary: A conservative documentation Q&A agent for the Solstice case study
+Requires-Python: >=3.11
+Provides-Extra: api
+Requires-Dist: fastapi>=0.115; extra == "api"
+Requires-Dist: uvicorn[standard]>=0.30; extra == "api"
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
+Requires-Dist: ruff>=0.8; extra == "dev"
